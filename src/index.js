@@ -33,7 +33,7 @@ return x
     
 }
 
-console.log(await getUserData(1))
+console.log(await getUserData(7))
 
 
 
@@ -41,8 +41,7 @@ console.log(await getUserData(1))
 
 
 
-// console.log(await db1(3))
-// console.log(await vault(3));
+
 
 
 
