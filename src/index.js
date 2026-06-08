@@ -27,7 +27,7 @@ let x = Promise.all([central(id),dbs[await central(id)](id), vault(id)]) .then(
     }
 )
 
-console.log(Date.now()-start)
+console.log(`This process took ${Date.now() - start} miliseconds`);
 
 return x 
     
